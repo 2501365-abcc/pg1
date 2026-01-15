@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ノート</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <p>メモ帳</p>
+      <form class="registration-form" onsubmit="return false;">
+
+        <input id="eventInput" type="text" placeholder="入力">
+
+        <button type="button" onclick="saveEvent()">保存</button>
+      </form>
+
+     
+      <ul id="eventList"></ul>
+    </div>
+  </body>
+</html>
